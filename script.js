@@ -57,6 +57,14 @@ let formContainer = document.getElementById("form-container")
 // Add an event listener that says on submit and using the event parameter
 formContainer.addEventListener("submit", function (event) {
   event.preventDefault()
+  // Using trim to remove whitespace
+  let taskValue = formContainer.task.value.trim()
+
+  // Check for empty input
+  if (taskValue === "") {
+    alert("Task cannot be blank.");
+    return;
+  }
 
   // Create a div container for our new task item
   let taskItem = document.createElement('div')
