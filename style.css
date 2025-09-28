@@ -1,0 +1,14 @@
+#list-container {
+  background-color: rgb(207, 161, 228);
+  border: 10px solid #ccc;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+#list-container>div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+  padding: 4px;
+}
